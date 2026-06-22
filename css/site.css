@@ -69,6 +69,10 @@ h1,h2,h3{font-weight:300;letter-spacing:-0.015em;line-height:1.04}
 .section.green-deep{background:var(--green-deep);color:var(--bone)}
 .section.indigo{background:var(--indigo);color:var(--bone)}
 .section.ink{background:var(--ink);color:var(--bone)}
+.section.green .lead,
+.section.green-deep .lead,
+.section.indigo .lead,
+.section.ink .lead{color:rgba(239,233,221,.94)}
 .center{text-align:center}
 .divider{display:flex;align-items:center;gap:24px;max-width:var(--maxw);margin:0 auto;padding:0 56px}
 .divider .rule{flex:1}
@@ -145,6 +149,7 @@ h1,h2,h3{font-weight:300;letter-spacing:-0.015em;line-height:1.04}
   .nav-links{display:none}
   .nav .book-btn{display:none}
   .nav-burger{display:flex}
+  .nav .brand .wm-sub{display:none}
   body.drawer-open .nav-burger span:nth-child(1){transform:translateY(6.5px) rotate(45deg)}
   body.drawer-open .nav-burger span:nth-child(2){opacity:0}
   body.drawer-open .nav-burger span:nth-child(3){transform:translateY(-6.5px) rotate(-45deg)}
@@ -326,6 +331,15 @@ h1,h2,h3{font-weight:300;letter-spacing:-0.015em;line-height:1.04}
 .room-card .price .per{font-size:12px;color:var(--muted)}
 .room-card .rc-foot .link-ar{color:var(--ochre);font-weight:500}
 .room-card:hover .rc-foot .link-ar{color:var(--gold)}
+@media (max-width:740px){
+  .cards.c3{grid-template-columns:repeat(2,1fr)}
+}
+@media (max-width:480px){
+  .cards.c3,.cards.c2{grid-template-columns:1fr}
+  .room-card .body{padding:14px 16px 16px}
+  .room-card h3{font-size:20px}
+  .room-card .rc-foot{margin-top:12px;padding-top:12px}
+}
 
 .feat{display:grid;grid-template-columns:1fr 1fr;gap:clamp(28px,5vw,72px);align-items:center}
 .feat.flip .feat-media{order:2}
