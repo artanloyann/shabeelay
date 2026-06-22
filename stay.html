@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Rooms &amp; Suites — Shabeelay Resort</title>
+<meta name="description" content="Six ways to stay beneath the highland sky — from a single aqal dome to a private pavilion at the leopard falls. View rooms, rates and book.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300;0,9..144,400;0,9..144,500;0,9..144,600;1,9..144,300;1,9..144,400&family=Jost:wght@300;400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/site.css">
+</head>
+<body data-page="stay">
+<div class="grain" aria-hidden="true"></div>
+
+<header class="pagehead">
+  <div class="bg"><img src="shabeely_images/image-166.png" alt="Aerial of the domed aqal pavilions and circular gardens of Shabeelay"></div>
+  <div class="wrap inner">
+    <div class="crumb"><a href="index.html">Home</a> · Stay</div>
+    <h1 class="serif">Where you&rsquo;ll sleep.</h1>
+    <p class="lead">Every room is a dome drawn from the Somali <em>aqal</em> — heritage you can lie down inside. Choose yours.</p>
+  </div>
+</header>
+
+<section class="section">
+  <div class="wrap">
+    <div class="split" style="align-items:end;margin-bottom:8px">
+      <p class="lead" data-reveal="up">Six room and suite types, each opening onto green lawns, water, or the leopard falls. Prices shown per night — toggle <strong>ETB / USD</strong> in the header.</p>
+      <p class="lead" data-reveal="up" style="--d:.08s"><a class="link-ar" href="book.html" data-cursor>Check availability for your dates <span class="ar">&rarr;</span></a></p>
+    </div>
+    <div class="cards c3 mt-l" id="all-rooms"></div>
+  </div>
+</section>
+
+<section class="section indigo center" style="position:relative;overflow:hidden">
+  <div class="bg" data-parallax="0.08" style="position:absolute;inset:0;z-index:0">
+    <img src="shabeely_images/image-169.png" alt="" style="width:100%;height:100%;object-fit:cover;opacity:.4">
+  </div>
+  <div class="wrap" style="position:relative;z-index:2">
+    <h2 class="h-lg serif" data-reveal="up">Found the one?</h2>
+    <p class="lead mt-s" data-reveal="up" style="--d:.06s;margin:0 auto">Pick your dates and we&rsquo;ll hold it for you.</p>
+    <div class="mt-l" data-reveal="up" style="--d:.1s"><a class="btn gold" href="book.html" data-cursor>Book a stay <span class="ar">&rarr;</span></a></div>
+  </div>
+</section>
+
+<script src="js/data.js"></script>
+<script src="js/site.js"></script>
+<script>document.getElementById('all-rooms').innerHTML = SHB.ROOMS.map(SHB.roomCardHTML).join('');</script>
+</body>
+</html>

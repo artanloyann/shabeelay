@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Room — Shabeelay Resort</title>
+<meta name="description" content="A room at Shabeelay Resort — domed aqal architecture beneath the Somali highland sky.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300;0,9..144,400;0,9..144,500;0,9..144,600;1,9..144,300;1,9..144,400&family=Jost:wght@300;400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/site.css">
+</head>
+<body data-page="stay">
+<div class="grain" aria-hidden="true"></div>
+
+<header class="pagehead" id="rd-head"></header>
+
+<section class="section">
+  <div class="wrap" id="rd-body"></div>
+</section>
+
+<section class="section bone center">
+  <div class="wrap">
+    <span class="eyebrow" style="justify-content:center" data-reveal="up">More to explore</span>
+    <h2 class="h-md serif mt-s" data-reveal="up" style="--d:.06s">Other ways to stay.</h2>
+    <div class="cards c3 mt-l" id="rd-other"></div>
+  </div>
+</section>
+
+<script src="js/data.js"></script>
+<script src="js/site.js"></script>
+<script>
+(function () {
+  const id = (window.SHB_QS || new URLSearchParams(location.search)).get('room');
+  const room = SHB.roomById(id) || SHB.ROOMS[0];
+  document.title = room.name + ' — Shabeelay Resort';
+
+  // ---- head ----
+  document.getElementById('rd-head').innerHTML = `
+    <div class="bg">${room.img ? `<img src="${room.img}" alt="${room.name}">` : ''}</div>
+    <div class="wrap inner">
+      <div class="crumb"><a href="index.html">Home</a> · <a href="stay.html">Stay</a> · ${room.name}</div>
+      <h1 class="serif">${room.name}</h1>
+      <p class="lead">${room.tagline}.</p>
+    </div>`;
+  if (!room.img) document.querySelector('#rd-head .bg').appendChild(
+    Object.assign(document.createElement('div'), { innerHTML: SHB.placeholder(room) }).firstChild);
+
+  // ---- body ----
+  const n = 2;
+  const gallery = `
+    <div class="rd-gallery">
+      <div class="g">${room.img ? `<img src="${room.img}" alt="${room.name}">` : SHB.placeholder(room)}</div>
+      <div class="g">${SHB.placeholder({ name: 'Interior', ph: room.ph }, 'Artist\u2019s impression')}</div>
+      <div class="g">${SHB.placeholder({ name: 'Terrace', ph: room.ph }, 'Artist\u2019s impression')}</div>
+    </div>`;
+
+  document.getElementById('rd-body').innerHTML = `
+    <div class="rd-grid">
+      <div>
+        <span class="eyebrow" data-reveal="up">${room.tier}</span>
+        <h2 class="h-md mt-s" data-reveal="up" style="--d:.05s">${room.long[0]}</h2>
+        <p class="lead mt-m" data-reveal="up" style="--d:.1s">${room.long[1] || room.short}</p>
+        ${gallery}
+        <div class="rd-specs mt-l" data-reveal="up">
+          <div class="s"><div class="l">Sleeps</div><div class="v serif">${room.sleeps}</div></div>
+          <div class="s"><div class="l">Beds</div><div class="v serif" style="font-size:18px">${room.beds}</div></div>
+          <div class="s"><div class="l">Size</div><div class="v serif">${room.size} m²</div></div>
+          <div class="s"><div class="l">View</div><div class="v serif" style="font-size:18px">${room.view}</div></div>
+        </div>
+        <h3 class="h-md mt-l" data-reveal="up" style="font-size:26px">In the room</h3>
+        <ul class="rd-amen mt-s" data-reveal="up" style="--d:.05s">
+          ${room.amenities.map(a => `<li>${a}</li>`).join('')}
+        </ul>
+      </div>
+      <aside>
+        <div class="rd-book" data-reveal="up">
+          <div class="price">
+            <div class="from" style="font-size:11px;letter-spacing:1.6px;text-transform:uppercase;color:var(--muted)">From / night</div>
+            <span class="amt"><span class="price-amt" data-etb="${room.etb}" data-usd="${room.usd}">${SHB.fmtPrice(room.etb)}</span></span>
+          </div>
+          <div class="mini">
+            <div class="f"><label>Arrival</label><input type="date" id="rd-in"></div>
+            <div class="f"><label>Departure</label><input type="date" id="rd-out"></div>
+            <div class="f"><label>Guests</label><select id="rd-guests">
+              ${[1, 2, 3, 4, 5].filter(x => x <= room.sleeps).map(x => `<option value="${x}" ${x === Math.min(2, room.sleeps) ? 'selected' : ''}>${x} guest${x > 1 ? 's' : ''}</option>`).join('')}
+            </select></div>
+          </div>
+          <a class="btn gold" id="rd-reserve" data-cursor>Reserve this room <span class="ar">&rarr;</span></a>
+          <p style="font-size:12.5px;color:var(--muted);margin-top:14px;line-height:1.6">No payment now — we hold the room and confirm by email.</p>
+        </div>
+      </aside>
+    </div>`;
+
+  // mini date defaults + reserve
+  const t = new Date(), i = new Date(t), o = new Date(t);
+  i.setDate(i.getDate() + 14); o.setDate(o.getDate() + 16);
+  const iso = d => d.toISOString().slice(0, 10);
+  const inEl = document.getElementById('rd-in'), outEl = document.getElementById('rd-out');
+  inEl.value = iso(i); inEl.min = iso(t); outEl.value = iso(o); outEl.min = iso(i);
+  inEl.addEventListener('change', () => outEl.min = inEl.value);
+  document.getElementById('rd-reserve').addEventListener('click', () => {
+    const p = new URLSearchParams({ room: room.id, in: inEl.value, out: outEl.value, guests: document.getElementById('rd-guests').value });
+    location.href = 'book.html?' + p.toString();
+  });
+
+  // other rooms
+  document.getElementById('rd-other').innerHTML =
+    SHB.ROOMS.filter(r => r.id !== room.id).slice(0, 3).map(SHB.roomCardHTML).join('');
+})();
+</script>
+</body>
+</html>

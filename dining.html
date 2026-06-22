@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Dining — Shabeelay Resort</title>
+<meta name="description" content="Three kitchens, one idea: this place, on a plate. Riverside fine dining, a Somali grill, and a banquet hall for four hundred.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300;0,9..144,400;0,9..144,500;0,9..144,600;1,9..144,300;1,9..144,400&family=Jost:wght@300;400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/site.css">
+</head>
+<body data-page="dining">
+<div class="grain" aria-hidden="true"></div>
+
+<header class="pagehead">
+  <div class="bg"><img src="shabeely_images/image-168.png" alt="The leopard falls at golden hour beside the dining terraces"></div>
+  <div class="wrap inner">
+    <div class="crumb"><a href="index.html">Home</a> · Dining</div>
+    <h1 class="serif">Eat the region.</h1>
+    <p class="lead">Camel over open fire, highland produce from the fruit park, slow afternoons that become long evenings.</p>
+  </div>
+</header>
+
+<section class="section">
+  <div class="wrap">
+    <p class="lead" data-reveal="up" style="max-width:64ch">Three kitchens share one belief: the best meal here tastes of <em>here</em> — the spices of the region, the produce of the park, the discipline of a kitchen that cares.</p>
+    <div class="dine mt-l" id="dine-list"></div>
+  </div>
+</section>
+
+<section class="section green center">
+  <div class="wrap">
+    <h2 class="h-lg serif" data-reveal="up">Hungry yet?</h2>
+    <p class="lead mt-s" data-reveal="up" style="--d:.06s;margin:0 auto">Book a stay and the table is yours. Dining is open to resident guests and, by arrangement, to visitors.</p>
+    <div class="mt-l" data-reveal="up" style="--d:.1s"><a class="btn ghost-light" href="book.html" data-cursor>Book a stay <span class="ar">&rarr;</span></a></div>
+  </div>
+</section>
+
+<script src="js/data.js"></script>
+<script src="js/site.js"></script>
+<script>
+document.getElementById('dine-list').innerHTML = SHB.DINING.map((d, i) => `
+  <div class="dine-row ${i % 2 ? 'flip' : ''}" data-reveal="up">
+    <div class="media">${SHB.media(d, 'Setting · artist\u2019s impression')}</div>
+    <div>
+      <div class="kind">${d.kind}</div>
+      <h3 class="serif">${d.name}</h3>
+      <div class="hours">${d.hours}</div>
+      <p class="lead mt-s" style="font-size:17px">${d.short}</p>
+      <ul class="dishes">${d.dishes.map(x => `<li>${x}</li>`).join('')}</ul>
+    </div>
+  </div>`).join('');
+</script>
+</body>
+</html>

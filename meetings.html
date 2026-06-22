@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Meetings &amp; Events — Shabeelay Resort</title>
+<meta name="description" content="High-tech meeting halls, a dedicated cultural venue, and banquet dining for up to 400 — for delegations, conferences and celebrations.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300;0,9..144,400;0,9..144,500;0,9..144,600;1,9..144,300;1,9..144,400&family=Jost:wght@300;400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/site.css">
+</head>
+<body data-page="meetings">
+<div class="grain" aria-hidden="true"></div>
+
+<header class="pagehead">
+  <div class="bg"><img src="shabeely_images/image-184.png" alt="The cultural pavilion and meeting halls at dusk"></div>
+  <div class="wrap inner">
+    <div class="crumb"><a href="index.html">Home</a> · Meetings &amp; Events</div>
+    <h1 class="serif">Gather here.</h1>
+    <p class="lead">For the meetings that matter, the conferences a region remembers, and the celebrations that fill a hall.</p>
+  </div>
+</header>
+
+<section class="section">
+  <div class="wrap split">
+    <div>
+      <span class="eyebrow" data-reveal="up">The setting</span>
+      <h2 class="h-lg mt-s" data-reveal="up" style="--d:.06s">Serious things,<br>in good company.</h2>
+    </div>
+    <div data-reveal="up" style="--d:.1s">
+      <p class="lead">High-tech meeting halls, a dedicated cultural venue, and three restaurants seating up to four hundred — set against drystone masonry and open highland sky. Equipped for delegations and conferences, warm enough for a wedding.</p>
+      <p class="lead mt-s">Secure arrival, private dining, and a flagship suite for heads of delegation. We&rsquo;ve hosted the highest level — we&rsquo;ll look after yours.</p>
+    </div>
+  </div>
+  <div class="wrap mt-l">
+    <div class="stats" data-reveal="up">
+      <div class="stat"><div class="n serif">400</div><div class="l">Banquet capacity</div></div>
+      <div class="stat"><div class="n serif">3</div><div class="l">Restaurants</div></div>
+      <div class="stat"><div class="n serif">1</div><div class="l">Cultural venue</div></div>
+      <div class="stat"><div class="n serif">51</div><div class="l">Keys for delegations</div></div>
+    </div>
+  </div>
+</section>
+
+<section class="section bone">
+  <div class="wrap split">
+    <div>
+      <h3 class="h-md serif" data-reveal="up">Enquire about an event.</h3>
+      <p class="lead mt-s" data-reveal="up" style="--d:.06s">Tell us a little, and our events team will be in touch with availability, capacities and a proposal.</p>
+      <p class="lead mt-s" data-reveal="up" style="--d:.1s"><a class="link-ar" href="contact.html" data-cursor>Or reach us directly <span class="ar">&rarr;</span></a></p>
+    </div>
+    <form data-reveal="up" style="--d:.1s" onsubmit="event.preventDefault();this.reset();document.getElementById('ev-ok').style.display='block';">
+      <div class="form-grid" style="grid-template-columns:1fr 1fr">
+        <div class="field"><label>Name</label><input required></div>
+        <div class="field"><label>Organisation</label><input></div>
+        <div class="field"><label>Email</label><input type="email" required></div>
+        <div class="field"><label>Approx. guests</label><input type="number" min="1"></div>
+        <div class="field full"><label>About your event</label><textarea rows="4"></textarea></div>
+      </div>
+      <button class="btn gold mt-m" type="submit">Send enquiry <span class="ar">&rarr;</span></button>
+      <div class="notice" id="ev-ok" style="display:none;margin-top:18px">Thank you — your enquiry is in. Our events team will reply within one working day.</div>
+    </form>
+  </div>
+</section>
+
+<script src="js/data.js"></script>
+<script src="js/site.js"></script>
+</body>
+</html>

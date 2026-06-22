@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Gallery — Shabeelay Resort</title>
+<meta name="description" content="Shabeelay Resort in photographs — the domes at blue hour, the leopard falls, the highland sky.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300;0,9..144,400;0,9..144,500;0,9..144,600;1,9..144,300;1,9..144,400&family=Jost:wght@300;400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/site.css">
+</head>
+<body data-page="gallery">
+<div class="grain" aria-hidden="true"></div>
+
+<header class="pagehead" style="min-height:48vh">
+  <div class="bg"><img src="shabeely_images/image-167.png" alt="Shabeelay at blue hour"></div>
+  <div class="wrap inner">
+    <div class="crumb"><a href="index.html">Home</a> · Gallery</div>
+    <h1 class="serif">In photographs.</h1>
+  </div>
+</header>
+
+<section class="section">
+  <div class="wrap">
+    <div class="gallery-grid" id="gal"></div>
+  </div>
+</section>
+
+<section class="section bone center">
+  <div class="wrap">
+    <h2 class="h-lg serif" data-reveal="up">See it for yourself.</h2>
+    <div class="mt-l" data-reveal="up" style="--d:.08s"><a class="btn gold" href="book.html" data-cursor>Book a stay <span class="ar">&rarr;</span></a></div>
+  </div>
+</section>
+
+<script src="js/data.js"></script>
+<script src="js/site.js"></script>
+<script>
+const GAL = [
+  ['image-167.png', 'Blue hour over the domes'],
+  ['image-168.png', 'The leopard falls, golden hour'],
+  ['image-166.png', 'The circular heart, by day'],
+  ['image-182.png', 'The leopard monument, green &amp; gold'],
+  ['image-184.png', 'The cultural pavilion at dusk'],
+  ['image-186.png', 'The play green'],
+  ['image-169.png', 'Lights through the highland dark'],
+  ['image-183.png', 'The monument cascade'],
+  ['image-187.png', 'Flags along the approach'],
+  ['image-185.png', 'Deep dusk aerial'],
+  ['image-188.png', 'Drystone and highland sky'],
+  ['image-198.png', 'The estate, gathering']
+];
+document.getElementById('gal').innerHTML = GAL.map(([f, c]) =>
+  `<figure data-reveal="fade"><img src="shabeely_images/${f}" alt="${c.replace(/&amp;/g,'and')}" loading="lazy"><figcaption>${c}</figcaption></figure>`).join('');
+</script>
+</body>
+</html>
