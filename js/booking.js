@@ -25,7 +25,7 @@
     return d > 0 ? Math.round(d) : 0;
   }
   function prettyDate(s) {
-    if (!s) return '—';
+    if (!s) return 'Not set';
     return new Date(s + 'T00:00').toLocaleDateString('en-GB', { day: 'numeric', month: 'short', year: 'numeric' });
   }
   function ph(room) {
@@ -129,9 +129,9 @@
         </div>
       </div>`).join('');
     panels[2].innerHTML = `
-      <span class="eyebrow"><span class="num">02</span> ${prettyDate(state.checkin)} &ndash; ${prettyDate(state.checkout)} &middot; ${n} night${n > 1 ? 's' : ''}</span>
+      <span class="eyebrow"><span class="num">02</span> ${prettyDate(state.checkin)} to ${prettyDate(state.checkout)} &middot; ${n} night${n > 1 ? 's' : ''}</span>
       <h2 class="h-md mt-s">Rooms open for your stay.</h2>
-      ${avail.length ? '' : '<div class="notice">No room sleeps that many guests — try the Medemer Family Aqal for up to five, or split across rooms.</div>'}
+      ${avail.length ? '' : '<div class="notice">No room sleeps that many guests. Try the Medemer Family Aqal for up to five, or split across rooms.</div>'}
       <div class="avail-list mt-m">${rows}</div>
       <div class="step-nav">
         <a class="btn back" id="back1" data-cursor>&larr; Change dates</a>
@@ -225,7 +225,7 @@
             </svg>
             <span class="eyebrow"><span class="num">04</span> Reserved</span>
             <h2 class="h-md mt-s">${state.guest.first}, your stay is held.</h2>
-            <p class="ticket-note">We&rsquo;ve emailed your confirmation to <strong>${state.guest.email}</strong>. Bring this reference when you arrive — we&rsquo;ll be expecting you under the highland sky.</p>
+            <p class="ticket-note">We&rsquo;ve emailed your confirmation to <strong>${state.guest.email}</strong>. Bring this reference when you arrive. We&rsquo;ll be expecting you under the highland sky.</p>
           </div>
           <div class="perf" aria-hidden="true"></div>
           <div class="ticket-body">

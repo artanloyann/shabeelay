@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <rect width="64" height="64" rx="13" fill="#1A1510"/>
+  <text x="32" y="45.5" text-anchor="middle" font-family="Georgia,'Times New Roman',serif" font-weight="600" font-size="42" fill="#EFE9DD">S</text>
+  <ellipse cx="45" cy="17" rx="3.4" ry="2.2" transform="rotate(-18 45 17)" fill="#C8973C"/>
+  <ellipse cx="21" cy="50" rx="3.4" ry="2.2" transform="rotate(-18 21 50)" fill="#C8973C"/>
+</svg>

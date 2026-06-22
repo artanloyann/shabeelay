@@ -26,10 +26,10 @@ window.SHB = (function () {
       etb: 9200, usd: 165,
       img: 'shabeely_images/image-167.png',
       ph: 'dome',
-      short: 'A single aqal dome opening onto green lawns — the everyday made quietly extraordinary.',
+      short: 'A single aqal dome opening onto green lawns. Quiet, unshowy, enough for a good stay.',
       long: [
         'Step inside the dome and the noise of the journey falls away. Warm plaster curves overhead; a low bed faces a wall of light where the lawns begin.',
-        'Wake to highland air and the smell of watered ground — then walk three minutes to breakfast under the arches.'
+        'Wake to highland air and the smell of watered ground. Then walk three minutes to breakfast under the arches.'
       ],
       amenities: ['Domed aqal architecture', 'King or queen bed', 'Rain shower', 'Garden terrace', 'Highland Wi-Fi', 'Tea & coffee tray']
     },
@@ -44,8 +44,8 @@ window.SHB = (function () {
       ph: 'suite',
       short: 'A generous suite beneath the signature dome, with a sitting area and a terrace facing the pavilions.',
       long: [
-        'The aqal — the dwelling Somali families have carried across this land for centuries — drawn large, in light and stone. A sitting room curves into the sleeping space; the terrace looks out over the lit pavilions at dusk.',
-        'Settle into the armchair as the domes turn gold. This is heritage you can lie down inside.'
+        'The aqal, the dwelling Somali families have carried across this land for centuries, drawn large in light and stone. A sitting room curves into the sleeping space; the terrace looks out over the lit pavilions at dusk.',
+        'Settle into the armchair as the domes turn gold. Stone and tradition, scaled for a long evening.'
       ],
       amenities: ['Separate sitting area', 'King bed', 'Soaking tub & rain shower', 'Private terrace', 'Nespresso & minibar', 'Twice-daily service']
     },
@@ -58,7 +58,7 @@ window.SHB = (function () {
       etb: 22000, usd: 390,
       img: 'shabeely_images/image-182.png',
       ph: 'river',
-      short: 'Wake to the sound of water — the suite looks toward the leopard fountain and the open highlands beyond.',
+      short: 'Wake to the sound of water. The suite looks toward the leopard fountain and the open highlands beyond.',
       long: [
         'Named for the Shabelle, the river that gives this arid land its abundance. Your windows hold the water features and, past them, the highlands running blue to the horizon.',
         'Open the doors at dawn and let the sound of moving water fill the room. In an arid country, this is the rarest luxury of all.'
@@ -69,7 +69,7 @@ window.SHB = (function () {
       id: 'leopard-pavilion',
       name: 'Leopard Pavilion',
       tier: 'Pavilion',
-      tagline: 'Quiet power, certain of itself',
+      tagline: 'Near the leopard falls',
       sleeps: 2, beds: '1 King', size: 72, view: 'Falls & monument',
       etb: 34000, usd: 600,
       img: 'shabeely_images/image-168.png',
@@ -90,7 +90,7 @@ window.SHB = (function () {
       etb: 28000, usd: 495,
       img: 'shabeely_images/image-186.png',
       ph: 'family',
-      short: 'Two connected domes by the play green — built for the way families actually travel together.',
+      short: 'Two connected domes by the play green, built for the way families actually travel together.',
       long: [
         'Two domes joined as one: a parents\u2019 room, a children\u2019s room, a shared sitting space that opens to the lawns where the playground waits.',
         'The children are out the door and onto the green before you\u2019ve unpacked. You make tea, and watch them from the terrace.'
@@ -106,10 +106,10 @@ window.SHB = (function () {
       etb: 60000, usd: 1050,
       img: 'shabeely_images/image-184.png',
       ph: 'flagship',
-      short: 'The estate\u2019s flagship residence — a private wing for heads of delegation and those who travel with them.',
+      short: 'The estate\u2019s flagship residence, a private wing for heads of delegation and those who travel with them.',
       long: [
         'A residence, not a room: a study, a dining room for private meetings, a bedroom under the largest dome on the property, and a terrace that takes in the whole estate at dusk.',
-        'A place built to receive the most important guests of a young, ambitious nation — and to make them feel, quietly, that they are exactly where they should be.'
+        'A place built to receive the most important guests of a young, ambitious nation, and to make them feel, quietly, that they are exactly where they should be.'
       ],
       amenities: ['Private wing & study', 'Dining for 8', 'Butler service', 'Panoramic terrace', 'Secure arrival', 'Meeting-room access']
     }
@@ -121,7 +121,7 @@ window.SHB = (function () {
       id: 'shabelle',
       name: 'Shabelle',
       kind: 'Riverside fine dining',
-      hours: 'Dinner · 6:30\u201310:30 pm',
+      hours: 'Dinner · 6:30 to 10:30 pm',
       img: 'shabeely_images/image-182.png',
       ph: 'river',
       short: 'Slow dining beside the water features, where East-African produce meets the discipline of a great kitchen.',
@@ -131,10 +131,10 @@ window.SHB = (function () {
       id: 'suqaar-house',
       name: 'Suqaar House',
       kind: 'Somali grill',
-      hours: 'All day · 12\u201311 pm',
+      hours: 'All day · 12 to 11 pm',
       img: 'shabeely_images/image-168.png',
       ph: 'grill',
-      short: 'Open fire, camel and goat suqaar, fresh anjero and sweet shaah — the food of this region, done properly.',
+      short: 'Open fire, camel and goat suqaar, fresh anjero and sweet shaah. The food of this region, done properly.',
       dishes: ['Camel suqaar, cumin & lime', 'Goat over basmati & raisins', 'Anjero, honey & ghee']
     },
     {
@@ -144,7 +144,7 @@ window.SHB = (function () {
       hours: 'By arrangement',
       img: 'shabeely_images/image-184.png',
       ph: 'hall',
-      short: 'A hall built for gatherings of consequence — weddings, delegations, the dinners a region remembers.',
+      short: 'A hall built for large gatherings: weddings, delegations, and formal dinners.',
       dishes: ['Whole-roast feast service', 'Plated banquet menus', 'Regional coffee ceremony']
     }
   ];
@@ -159,12 +159,12 @@ window.SHB = (function () {
     {
       id: 'fruit-park', name: 'The 10,000-Tree Fruit Park', kicker: 'Abundance',
       img: '', ph: 'fruit',
-      short: 'Ten thousand trees coaxed from dry highland ground — walk the rows, taste the season, watch an arid land made green.'
+      short: 'Ten thousand trees coaxed from dry highland ground. Walk the rows, taste the season, watch an arid land made green.'
     },
     {
       id: 'camel-park', name: 'The Camel Park', kicker: 'Heritage',
       img: '', ph: 'camel',
-      short: 'An authentic camel park, the animal at the heart of Somali pastoral life — meet them, walk with them, learn their world.'
+      short: 'An authentic camel park, the animal at the heart of Somali pastoral life. Meet them, walk with them, learn their world.'
     },
     {
       id: 'walks', name: '15.4 km of Shaded Walks', kicker: 'Air',
@@ -174,7 +174,7 @@ window.SHB = (function () {
     {
       id: 'cultural-venue', name: 'The Cultural Venue', kicker: 'Gathering',
       img: 'shabeely_images/image-184.png',
-      short: 'A dedicated stage for heritage, music and performance — where the region tells its own story, in its own voice.'
+      short: 'A dedicated stage for heritage, music and performance, where the region tells its own story in its own voice.'
     }
   ];
 
@@ -183,17 +183,17 @@ window.SHB = (function () {
     {
       img: 'shabeely_images/image-196.png',
       title: 'Inaugurated by three heads of state',
-      body: 'Opened on 31 January 2026 in the presence of the leaders of Ethiopia, Somalia and Djibouti \u2014 a flagship of the Dine for Generations initiative.'
+      body: 'Opened on 31 January 2026 with the leaders of Ethiopia, Somalia and Djibouti. Part of the Dine for Generations initiative.'
     },
     {
       img: 'shabeely_images/image-188.png',
       title: 'A Medemer flagship',
-      body: 'Built in the spirit of Medemer \u2014 coming together \u2014 as proof that an arid region can be made abundant, and welcoming to the world.'
+      body: 'Built in the spirit of Medemer, coming together, as proof that an arid region can be made abundant and welcoming to the world.'
     },
     {
       img: 'shabeely_images/image-199.png',
       title: 'A region, reintroduced',
-      body: 'A statement of confidence and permanence for the Somali Region of Ethiopia \u2014 world-class hospitality, ~29 km from Jigjiga.'
+      body: 'World-class hospitality in the Somali Region of Ethiopia, ~29 km from Jigjiga.'
     }
   ];
 

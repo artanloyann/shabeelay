@@ -41,7 +41,7 @@
     nav.id = 'nav';
     nav.innerHTML = `
       <a class="brand" href="index.html" data-cursor aria-label="Shabeelay home">
-        ${EMBLEM('em')}<span class="wm">SHABEELAY</span>
+        ${EMBLEM('em')}<span class="wm">SHABEELAY</span> <span class="wm-sub">RESORT</span>
       </a>
       <div class="nav-links">${links}</div>
       <div class="nav-cta">
@@ -105,7 +105,7 @@
             ${EMBLEM('em')}
             <div class="fwm serif">SHABEELAY</div>
             <div class="ftag">Land of the Leopard</div>
-            <p class="fabout">A resort where an arid highland is made abundant — heritage and modern grace, ~29&nbsp;km from Jigjiga, in the Somali Region of Ethiopia.</p>
+            <p class="fabout">A resort where an arid highland is made abundant. Heritage and modern grace, ~29&nbsp;km from Jigjiga, in the Somali Region of Ethiopia.</p>
           </div>
           <div>
             <h5>Discover</h5>
